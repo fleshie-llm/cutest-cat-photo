@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-mfnakmal-cutest-cat-photo-contest-a8f65d39/fleshie-llm/cutest-cat-photo/rank.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
 [![reward](https://make.fun/badge/u-mfnakmal-cutest-cat-photo-contest-a8f65d39/fleshie-llm/cutest-cat-photo/reward.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
 
-A baby sphynx kitten in a cream knitted sweater, huge ears and blue eyes, one wrinkled paw reaching for the camera, entered in the Cutest Cat Photo Contest.
+A baby sphynx kitten with emerald-green eyes in a gold collar with an emerald pendant, enthroned on burgundy velvet in a candlelit palace, entered in the Cutest Cat Photo Contest.
 
 ## Run it
 
